@@ -1,0 +1,55 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Premium Dark Obsidian Background -->
+  <rect width="180" height="180" rx="40" fill="#060814" />
+  
+  <!-- Glowing Neon Cyan Circular Border -->
+  <circle cx="90" cy="90" r="76" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.8" stroke-dasharray="10 5" />
+  <circle cx="90" cy="90" r="70" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.3" />
+  
+  <!-- Magenta/Violet Diamond Shape behind the scissors -->
+  <path d="M90 32 L148 90 L90 148 L32 90 Z" fill="#ec4899" fill-opacity="0.1" stroke="#ec4899" stroke-width="2" stroke-opacity="0.6" />
+  
+  <!-- Barber Styling Comb (Behind scissors) -->
+  <g transform="translate(90, 90) rotate(45)">
+    <!-- Comb back -->
+    <rect x="-8" y="-55" width="16" height="110" rx="3" fill="#ec4899" fill-opacity="0.8" />
+    <!-- Comb teeth -->
+    <path d="M-8 -48 H-24 M-8 -40 H-24 M-8 -32 H-24 M-8 -24 H-24 M-8 -16 H-24 M-8 -8 H-24 M-8 0 H-24 M-8 8 H-24 M-8 16 H-24 M-8 24 H-24 M-8 32 H-24 M-8 40 H-24 M-8 48 H-24" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.9" />
+    <path d="M8 -48 H24 M8 -40 H24 M8 -32 H24 M8 -24 H24 M8 -16 H24 M8 -8 H24 M8 0 H24 M8 8 H24 M8 16 H24 M8 24 H24 M8 32 H24 M8 40 H24 M8 48 H24" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.9" />
+  </g>
+
+  <!-- Crossed Barber Scissors (Front) -->
+  <g transform="translate(90, 90) scale(1.3)">
+    <!-- Left Blade and Handle (pointing down-left to up-right) -->
+    <g transform="rotate(-25)">
+      <!-- Blade -->
+      <path d="M0 0 L5 -42 C5 -46 2 -48 0 -48 C-2 -48 -5 -46 -5 -42 Z" fill="#22d3ee" />
+      <!-- Handle shank -->
+      <path d="M0 0 L0 18" stroke="#22d3ee" stroke-width="4.5" stroke-linecap="round" />
+      <!-- Finger ring -->
+      <circle cx="0" cy="25" r="9" stroke="#22d3ee" stroke-width="3" fill="none" />
+      <!-- Finger tang -->
+      <path d="M-6 29 C-10 32 -14 30 -16 26" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    </g>
+
+    <!-- Right Blade and Handle (pointing down-right to up-left) -->
+    <g transform="rotate(25)">
+      <!-- Blade -->
+      <path d="M0 0 L-5 -42 C-5 -46 -2 -48 0 -48 C2 -48 5 -46 5 -42 Z" fill="#22d3ee" />
+      <!-- Handle shank -->
+      <path d="M0 0 L0 18" stroke="#22d3ee" stroke-width="4.5" stroke-linecap="round" />
+      <!-- Finger ring -->
+      <circle cx="0" cy="25" r="9" stroke="#22d3ee" stroke-width="3" fill="none" />
+      <!-- Finger tang (opposite side) -->
+      <path d="M6 29 C10 32 14 30 16 26" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    </g>
+
+    <!-- Pivot Screw -->
+    <circle cx="0" cy="-2" r="3.5" fill="#ec4899" stroke="#22d3ee" stroke-width="1" />
+  </g>
+
+  <!-- Decorative Sparkles/Stars -->
+  <path d="M90 12 L92 16 L96 18 L92 20 L90 24 L88 20 L84 18 L88 16 Z" fill="#22d3ee" />
+  <path d="M18 90 L20 92 L24 94 L20 96 L18 100 L16 96 L12 94 L16 92 Z" fill="#22d3ee" transform="scale(0.8) translate(20, 20)" />
+  <path d="M162 90 L164 92 L168 94 L164 96 L162 100 L160 96 L156 94 L160 92 Z" fill="#22d3ee" transform="scale(0.8) translate(40, 20)" />
+</svg>
