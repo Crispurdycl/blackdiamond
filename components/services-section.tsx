@@ -71,7 +71,7 @@ export function ServicesSection() {
                   )}
 
                   {/* Category icon */}
-                  <div className="text-4xl mb-4">{categoryIcons[service.category]}</div>
+                  <div className="text-4xl mb-4">{categoryIcons[service.category || 'haircut']}</div>
 
                   {/* Service name */}
                   <h3 className="text-xl font-semibold mb-2 text-foreground group-hover:text-gold transition-colors">

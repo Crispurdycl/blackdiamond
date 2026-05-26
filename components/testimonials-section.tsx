@@ -69,11 +69,11 @@ export function TestimonialsSection() {
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-graphite flex items-center justify-center">
                     <span className="text-sm font-semibold text-gold">
-                      {testimonial.name.split(' ').map(n => n[0]).join('')}
+                      {(testimonial.name || testimonial.client_name || 'Cliente').split(' ').map(n => n[0]).join('')}
                     </span>
                   </div>
                   <div>
-                    <p className="font-semibold text-foreground">{testimonial.name}</p>
+                    <p className="font-semibold text-foreground">{testimonial.name || testimonial.client_name || 'Cliente'}</p>
                     {testimonial.service && (
                       <p className="text-xs text-gold">{testimonial.service}</p>
                     )}

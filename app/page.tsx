@@ -66,7 +66,7 @@ export default function HomePage() {
       
       <FloatingWhatsApp />
       
-      <StickyMobileCTA onOpenAIRecommender={() => setIsAIRecommenderOpen(true)} />
+      <StickyMobileCTA />
 
       {/* AI Haircut Recommender Modal */}
       <AIRecommender 

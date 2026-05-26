@@ -174,7 +174,7 @@ export function BookingSection({ preselectedServiceId, preselectedBarberId, onCl
       
       // Calculate end time based on service duration
       const [hours, minutes] = selectedTime.split(':').map(Number)
-      const totalMinutes = hours * 60 + minutes + selectedServiceData.duration
+      const totalMinutes = hours * 60 + minutes + (selectedServiceData.duration || 30)
       const endHours = Math.floor(totalMinutes / 60).toString().padStart(2, '0')
       const endMinutes = (totalMinutes % 60).toString().padStart(2, '0')
       const endTimeStr = `${endHours}:${endMinutes}`
